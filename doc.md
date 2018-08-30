@@ -1,5 +1,5 @@
-## Name
-**doc** - Documentation for your shell scripts!
+## doc
+Documentation for your shell scripts!
 
 - [Usage](#usage)
 - [Options](#options)

@@ -1,1 +1,4 @@
-# Welcome to the shellm-doc wiki!
+# Welcome to the doc wiki!
+
+## Scripts
+- [doc](doc)
